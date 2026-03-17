@@ -1,0 +1,23 @@
+# Java
+target/
+*.class
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Node (if API gateway uses it)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
